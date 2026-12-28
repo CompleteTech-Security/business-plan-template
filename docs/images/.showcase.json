@@ -1,14 +1,53 @@
 {
- "config_sha256": "07d711d1ba57ee61e2d71a6b4ca6c4d6a62862781fe940a194bc3a08519a10eb",
- "fingerprint": "6a80c3817100fb1a90f83fe9ea74a6c4216ff319fb76bb4139529faf018e933f",
+ "config_sha256": "dca57c4873dc21649581bb5ce9ac039a6aae328365865c731fff56845c23cd94",
+ "evidence": {
+  "config_sha256": "dca57c4873dc21649581bb5ce9ac039a6aae328365865c731fff56845c23cd94",
+  "inputs": {
+   "description": "Create a company-neutral business plan for an AI-enabled security and technology services practice.",
+   "icon_sha256": "d25a6a3672393cee3d4fdbc7d20723b0afd10f151787406a9166b616125e1dfc",
+   "language": "HTML",
+   "license": "NOASSERTION",
+   "override_sha256": "9f8ebdff6261d45018e55eb2d8336535eafa6b4ef93576a978b265b858564550",
+   "owner": "CompleteTech-Security",
+   "repo": "business-plan-template",
+   "topics": [
+    "ai",
+    "ai-agent",
+    "completetech",
+    "cve",
+    "html",
+    "security",
+    "security-check",
+    "template"
+   ],
+   "type": "security-check",
+   "visibility": "public"
+  },
+  "missing": [],
+  "outputs": {
+   "README.md": {
+    "sha256": "329b540f9a8a60593f9de6d50646ab75b74151da9391bf970c70fddd8136d143"
+   },
+   "docs/images/banner.png": {
+    "sha256": "6eac0c5fd278d2aeeaed3d0141a95a0a1d079a5a83042332f51cc3c58ab18f1a"
+   },
+   "docs/images/card.svg": {
+    "sha256": "637f6da4b88f06c33acd12419447da09ea9dd780cfed6d54937aa42573f462b0"
+   }
+  },
+  "pending_jobs": false,
+  "scope": "recorded-outputs",
+  "version": 1
+ },
+ "fingerprint": "984df73c79776c78c116b49925bb16a7f73bc0e8736c5f8319c95c63e7f8ba00",
  "inputs": {
   "description": "Create a company-neutral business plan for an AI-enabled security and technology services practice.",
-  "icon_sha256": null,
+  "icon_sha256": "d25a6a3672393cee3d4fdbc7d20723b0afd10f151787406a9166b616125e1dfc",
   "language": "HTML",
   "license": "NOASSERTION",
-  "override_sha256": "98bffe9753e16c353676490c52c9debe88f84ecc216e2126c043a5d94175ddd7",
+  "override_sha256": "9f8ebdff6261d45018e55eb2d8336535eafa6b4ef93576a978b265b858564550",
   "owner": "CompleteTech-Security",
-  "repo": "business-plan",
+  "repo": "business-plan-template",
   "topics": [
    "ai",
    "ai-agent",
@@ -16,6 +55,7 @@
    "cve",
    "html",
    "security",
+   "security-check",
    "template"
   ],
   "type": "security-check",
@@ -23,12 +63,12 @@
  },
  "outputs": {
   "banner.png": {
-   "bytes": 257286,
+   "bytes": 140024,
    "chips": [
     {
      "box": [
       520,
-      240.2,
+      240.1,
       170.1,
       38
      ],
@@ -39,7 +79,7 @@
     {
      "box": [
       702.1,
-      240.2,
+      240.1,
       119.4,
       38
      ],
@@ -50,7 +90,7 @@
     {
      "box": [
       833.5,
-      240.2,
+      240.1,
       135.2,
       38
      ],
@@ -59,19 +99,42 @@
      "text": "20 sections"
     }
    ],
-   "icon_source": "org-mark",
+   "fingerprint": "984df73c79776c78c116b49925bb16a7f73bc0e8736c5f8319c95c63e7f8ba00",
+   "icon_source": "repo",
    "px": [
     2560,
     720
    ],
    "repository_id": 1438957589,
    "scale": 2,
-   "sha256": "0be0672625a6f056f0b92f4c61045e3fa6a30d543aafc9d47296de1952d80178"
+   "sha256": "6eac0c5fd278d2aeeaed3d0141a95a0a1d079a5a83042332f51cc3c58ab18f1a"
   },
   "card.svg": {
-   "bytes": 21607,
+   "bytes": 27448,
+   "fingerprint": "984df73c79776c78c116b49925bb16a7f73bc0e8736c5f8319c95c63e7f8ba00",
    "repository_id": 1438957589,
-   "sha256": "7485caa73d90af92132df2844034c5f7aa4bb91cb0e4d708d3958810e17cb0c3"
+   "sha256": "637f6da4b88f06c33acd12419447da09ea9dd780cfed6d54937aa42573f462b0"
+  }
+ },
+ "provenance": {
+  "fingerprint": "984df73c79776c78c116b49925bb16a7f73bc0e8736c5f8319c95c63e7f8ba00",
+  "first_run_at": "2026-12-28T23:45:45Z",
+  "last_changed_at": "2026-12-28T23:47:23Z",
+  "last_run_at": "2026-12-28T23:47:23Z",
+  "publisher": "CompleteTech LLC",
+  "run_count": 2,
+  "skill": "github-showcase-skill",
+  "skill_url": "https://github.com/CompleteTech-Skills/github-showcase-skill",
+  "skill_version": "1.0.0",
+  "standard": "ct-std-v1",
+  "surfaces": [
+   "README.md",
+   "docs/images/banner.png",
+   "docs/images/card.svg"
+  ],
+  "target": {
+   "id": "CompleteTech-Security/business-plan-template",
+   "kind": "repo"
   }
  },
  "schema": 1,
